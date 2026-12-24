@@ -1,5 +1,12 @@
 # Changelog
 
+## [Unreleased]
+### Fixed
+- External links in posts keep Flarum's default `ugc nofollow` in their `rel` attribute (lost since 2.2.0)
+
+### Added
+- GitHub Actions workflows (PHP unit tests, JS checks & build)
+
 ## [2.2.1] - 2026-10-18
 ### Fixed
 - Consider same-host links outside the forum base path as external

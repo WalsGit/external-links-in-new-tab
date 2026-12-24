@@ -1,0 +1,14 @@
+name: External Links JS
+
+on: [workflow_dispatch, push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  run:
+    uses: flarum/framework/.github/workflows/REUSABLE_frontend.yml@2.x
+    with:
+      # `main_git_branch` is left unset on purpose: when it names our main branch,
+      # the workflow commits the built JS to it. `js/dist` is committed by hand here.
+      node_version: 24

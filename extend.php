@@ -19,5 +19,5 @@ return [
         ->js(__DIR__.'/js/dist/forum.js'),
     (new Extend\Link())
         ->setTarget(fn (?UriInterface $uri, UriInterface $siteUrl) => ExternalLink::isExternal($uri, $siteUrl) ? '_blank' : null)
-        ->setRel(fn (?UriInterface $uri, UriInterface $siteUrl) => ExternalLink::isExternal($uri, $siteUrl) ? 'noopener noreferrer' : null),
+        ->setRel(fn (?UriInterface $uri, UriInterface $siteUrl) => ExternalLink::isExternal($uri, $siteUrl) ? 'ugc nofollow noopener noreferrer' : null),
 ];
