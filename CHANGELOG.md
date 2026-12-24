@@ -1,6 +1,6 @@
 # Changelog
 
-## [Unreleased]
+## [2.2.2] - 2026-12-24
 ### Fixed
 - External links in posts keep Flarum's default `ugc nofollow` in their `rel` attribute (lost since 2.2.0)
 
